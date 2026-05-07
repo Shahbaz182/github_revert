@@ -1,0 +1,64 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgb(156, 156, 231);
+    font-family: Arial, sans-serif;
+}
+
+.main{
+    width: 480px;
+    background: white;
+    padding: 40px 40px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+
+.main h1{
+    color: #333;
+    margin-bottom: 25px;
+    font-size: 32px;
+}
+
+
+.child{
+    width: 100%;
+    padding: 16px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+.child:focus{
+    border-color: #5b8dff;
+    box-shadow: 0 0 8px rgba(91,141,255,0.4);
+}
+
+
+.login-button{
+    width: 100%;
+    padding: 14px;
+    background: #1e88e5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.login-button:hover{
+    background: #1565c0;
+    transform: translateY(-2px);
+}
